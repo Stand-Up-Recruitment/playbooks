@@ -299,7 +299,7 @@ footer{padding:48px 0 60px;color:var(--muted);font-size:16px}
     <div>
       <ol class="steps">
         <li>Agree a day and time while they’re still on the phone. Today or tomorrow is best.</li>
-        <li>Open the job card for their trade and find the candidate.</li>
+        <li>Go to your placer’s MOCK job card, called <b>Mock Jobs - [Placer Name]</b>, and find the candidate.</li>
         <li>Move them to the <b>Phone Interview</b> stage.</li>
         <li>Click the three dots beside their name, then <b>Schedule Event</b>, then <b>Interview</b>.</li>
         <li>Fill in the date, start time and end time.</li>
@@ -356,7 +356,7 @@ footer{padding:48px 0 60px;color:var(--muted);font-size:16px}
         <li>Done? Change Status to <b>Unresponsive</b> and work through it.</li>
         <li>Then <b>No Engage</b>.</li>
       </ol>
-      <p>JobAdder only lets you pick one status at a time, so always go in this order. No Show-Up candidates aren’t on your list. The placer handles those.</p>
+      <p>JobAdder only lets you pick one status at a time, so always go in this order. No Show-Up candidates aren’t on your list. When one misses their internal, the placer sends you a task to rebook them once. Never rebook them a second time.</p>
       <a class="vid" data-video="unanswered" href="#">Watch: filtering your list</a>
     </div>
   </details>
@@ -403,13 +403,15 @@ footer{padding:48px 0 60px;color:var(--muted);font-size:16px}
           <tr><td>Unanswered</td><td>They didn’t pick up, or asked you to call back.</td></tr>
           <tr><td>Unresponsive</td><td>No answer 3 times.</td></tr>
           <tr><td>No Engage</td><td>Set by the bot only. They wouldn’t talk to a bot, so call them yourself.</td></tr>
-          <tr><td>Screened</td><td>You’ve spoken to them and you’re not booking them right now. Make sure Notice Period is right.</td></tr>
+          <tr><td>Screened</td><td>You’ve spoken to them and we could place them, now or later. Good with no job right now, or waiting on a qualification, passport or licence. Make sure Notice Period is right.</td></tr>
+          <tr><td>Not Qualified</td><td>We can’t place them at all. Not strong enough to hold onto, no trade background, or an overseas trade licence with no NZ equivalent. Bot 2 won’t call them.</td></tr>
           <tr><td>In Process</td><td>You’ve booked them in with a placer.</td></tr>
-          <tr><td>No Show-Up</td><td>They missed their Teams call.</td></tr>
+          <tr><td>No Show-Up</td><td>They missed their Teams call. The placer sends you a task to rebook them once. Never rebook them a second time.</td></tr>
           <tr><td>Not Interested</td><td>Not moving any more, or found a job.</td></tr>
           <tr><td>Do Not Use</td><td>Serious cases only, like rude or unreliable. Check with Les first.</td></tr>
         </tbody>
       </table></div>
+      <p><b>Screened or Not Qualified?</b> Ask: could we ever place this person? Real NZ trade, licence or plant experience but short on hours or tickets: Screened. Never: Not Qualified. Not sure? Use Screened.</p>
       <div class="warn"><b>Never click Reject on a job card.</b> It marks the candidate Do Not Use, even if they were just wrong for that one job. Always change the status on their profile instead.</div>
       <a class="vid" data-video="status" href="#">Watch: changing a tag</a>
     </div>
@@ -493,9 +495,9 @@ var OUTCOMES = {
              "Tell them on the call when you’ll check in next.",
              "Send the “Not ready yet” text."],
       videos:[["notice","Watch: updating Notice Period"],["status","Watch: changing a tag"]]}],
-    ["They don’t tick the boxes", {cls:"stop", tag:"Screened", color:"var(--stop)",
+    ["They don’t tick the boxes", {cls:"stop", tag:"Screened / Not Qualified", color:"var(--stop)",
       steps:["Thank them and end the call nicely.",
-             "Change their status to Screened.",
+             "Change their status to Screened if they could suit a role later, or Not Qualified if we could never place them. Not sure? Use Screened.",
              "Fill in whatever details you got."],
       videos:[["status","Watch: changing a tag"]]}],
     ["Not interested, or already found a job", NOTINT]
