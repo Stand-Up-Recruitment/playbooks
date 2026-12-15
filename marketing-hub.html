@@ -3,7 +3,7 @@
 <head>
 <script>
 (function(){
-  var VALID_ROLES = ['marketing', 'accounts', 'recruiter', 'support', 'marketing2'];
+  var VALID_ROLES = ['marketing', 'accounts', 'recruiter', 'support'];
   if(VALID_ROLES.indexOf(sessionStorage.getItem('playbook-auth')) === -1){
     window.location.href = 'login.html';
   }
@@ -344,11 +344,6 @@ body{
   <span class="toggle-icon">&#8592;</span>
   <span>Hub</span>
 </a>
-<script>
-if(sessionStorage.getItem('playbook-auth') === 'marketing2'){
-  document.getElementById('hub-back').style.display = 'none';
-}
-</script>
 <button id="theme-toggle" onclick="toggleTheme()" title="Toggle dark/light mode">
   <span class="toggle-icon" id="toggle-icon">&#9728;&#65039;</span>
   <span id="toggle-label">Light</span>
